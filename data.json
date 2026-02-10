@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "Yash Bansal",
+        "age": 20,
+        "city": "Modinagar"
+    },
+    {
+        "id": 2,
+        "name": "Vishal Singh",
+        "age": 20,
+        "city": "Kanpur"
+    },
+    {
+        "id": 3,
+        "name": "Sudhanshu Gupta",
+        "age": 20,
+        "city": "Bihari"
+    }
+]
